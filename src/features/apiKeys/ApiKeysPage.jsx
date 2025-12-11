@@ -551,7 +551,7 @@ export default function ApiKeysPage() {
                       onClick={() => handleDelete(k._id)}
                       className="px-2 py-1 text-[10px] rounded-lg bg-red-900/50 text-red-100 border border-red-700/70 hover:bg-red-800 transition-colors"
                     >
-                      Delete
+                      Delete This
                     </button>
                   </td>
                 </tr>
